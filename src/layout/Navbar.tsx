@@ -12,9 +12,10 @@ function Navbar() {
 
   const navLinks = [
     { name: 'About', href: '#about' },
+     { name: 'Tech', href: '#tech' },
+    { name: 'skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Tech', href: '#tech' },
+   
   ];
 
   return (
