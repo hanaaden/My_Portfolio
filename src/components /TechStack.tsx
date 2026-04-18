@@ -22,6 +22,7 @@ const TechStack = () => {
       skills: [
         { name: "Node.js", icon: "https://cdn.simpleicons.org/nodedotjs/339933" },
         { name: "Express", icon: "https://cdn.simpleicons.org/express/white" },
+         { name: "TypeScript", icon: "https://cdn.simpleicons.org/typescript/3178C6" },
         { name: "Python", icon: "https://cdn.simpleicons.org/python/3776AB" },
         { name: "Java", icon: "https://cdn.simpleicons.org/openjdk/white" },
       ]

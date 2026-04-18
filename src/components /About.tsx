@@ -1,8 +1,8 @@
 
 function About() {
   const stats = [
-    { label: 'Frontend', value: 'React, Tailwind, Next.js' },
-    { label: 'Backend', value: 'Node.js, Express' },
+    { label: 'Frontend', value: 'React, Tailwind, Next.js , Typescript' },
+    { label: 'Backend', value: 'Node.js, Express , Typescript' },
     { label: 'Database', value: 'PostgreSQL' },
     { label: 'Runtime', value: 'Node/Bun' },
   ];
@@ -20,11 +20,11 @@ function About() {
               01. Background
             </h2>
             <h3 className="text-white text-4xl md:text-5xl font-bold mb-6">
-              Engineering Digital <br /> 
-              <span className="text-cyan-200">Solutions.</span>
+              WHO IS <br /> 
+              <span className="text-cyan-200">HANA ADEN</span>
             </h3>
             <p className="text-gray-400 text-lg leading-relaxed mb-6">
-              I am a dedicated PERN Stack Developer with a passion for building 
+              I am a dedicated Full Stack Developer with a passion for building 
               scalable, high-performance web applications. My approach focuses on 
               clean code, intuitive user experiences, and robust database architecture.
             </p>

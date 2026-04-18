@@ -22,7 +22,7 @@ function Hero() {
           
           <div className="mt-4 inline-block">
             <p className="text-xl md:text-3xl text-gray-400 font-mono border-l-4 border-cyan-400 pl-4 py-1">
-              PERN Stack Developer
+              Full Stack Developer
             </p>
           </div>
 
