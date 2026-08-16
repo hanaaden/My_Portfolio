@@ -1,9 +1,9 @@
-import Home from "../pages/Home"
+import Homepage from "../pages/Homepage"
 
 function MainRoute() {
   return (
     <div>
-      <Home/>
+      <Homepage/>
     </div>
   )
 }
