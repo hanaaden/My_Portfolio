@@ -3,7 +3,6 @@ import {
   Github,
   Linkedin,
   Mail,
-  ArrowUpRight,
   Menu,
   X,
 } from 'lucide-react';
