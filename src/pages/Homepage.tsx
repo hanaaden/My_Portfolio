@@ -200,7 +200,7 @@ function Hero() {
             <a href="#projects" className="btn btn--primary">
               View Projects
             </a>
-            <a href="/Hana_Aden_Resume.pdf" className="btn btn--ghost">
+            <a href="/Hana_Aden_Resume_2026.pdf" className="btn btn--ghost">
               Résumé
             </a>
           </div>
